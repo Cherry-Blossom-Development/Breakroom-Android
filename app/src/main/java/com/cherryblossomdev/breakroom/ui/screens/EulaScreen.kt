@@ -128,7 +128,7 @@ fun EulaScreen(
             )
 
             Text(
-                text = "Effective Date: March 18, 2026",
+                text = "Effective Date: December 16, 2026",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 textAlign = TextAlign.Center,
@@ -154,66 +154,72 @@ fun EulaScreen(
 
             EulaSection(
                 number = "3",
+                title = "One Account for Prosaurus and Greywire Studio",
+                body = "Your account is shared with the Greywire Studio community (community.greywirestudio.com), another service run by Cherry Blossom Development LLC. You sign in to both with the same username and password, and your profile, friends, direct messages, and Lyric Lab songs and lyrics are the same on both sites. Chat rooms, recordings and bands belong to the site where they were created and are not shown on the other.\n\nThis Agreement covers your account on both sites. A subscription also covers your account on both sites. A suspension or termination applies to the whole account."
+            )
+
+            EulaSection(
+                number = "4",
                 title = "Prohibited Content — Zero Tolerance Policy",
                 body = "We maintain a zero-tolerance policy for objectionable content. The following types of content are strictly prohibited and will result in immediate account termination without warning or refund:\n\n• Sexually explicit or pornographic content of any kind.\n\n• Content that exploits, endangers, or sexualizes minors in any way. Such content will be reported to the NCMEC and relevant law enforcement.\n\n• Hate speech or discriminatory content targeting individuals or groups based on race, ethnicity, religion, gender, sexual orientation, disability, national origin, or any other protected characteristic.\n\n• Content that promotes, glorifies, or incites violence, self-harm, terrorism, or illegal activity.\n\n• Harassment, threats, or intimidation directed at any person or group.\n\n• Spam, misinformation, or deliberately false content intended to deceive or mislead other users.\n\n• Content that violates any applicable law, including copyright, defamation, privacy, or consumer protection laws.\n\n• Malware, phishing links, or any content designed to compromise the security of other users or systems."
             )
 
             EulaSection(
-                number = "4",
+                number = "5",
                 title = "Prohibited Conduct — Zero Tolerance for Abusive Users",
                 body = "We maintain a zero-tolerance policy for abusive behavior. The following conduct is strictly prohibited and will result in immediate and permanent account termination:\n\n• Harassment or bullying of other users, including repeated unwanted contact, public humiliation, or coordinated attacks.\n\n• Threatening or intimidating any user, employee, or person associated with the Service.\n\n• Impersonating another person, company, or entity in a misleading or harmful way.\n\n• Unauthorized access or hacking — attempting to access accounts, systems, or data that are not your own.\n\n• Circumventing or undermining security measures, including sharing login credentials or attempting to bypass account verification.\n\n• Deliberately disrupting the Service, including denial-of-service attacks, flooding, or other technically abusive behavior.\n\n• Creating multiple accounts to evade a ban or circumvent any restriction placed on your access.\n\n• Collecting or scraping user data without authorization.\n\nUsers who engage in any of the above conduct will be permanently banned. We cooperate fully with law enforcement when conduct may constitute a criminal offense."
             )
 
             EulaSection(
-                number = "5",
+                number = "6",
                 title = "Content Ownership and Responsibility",
                 body = "You retain ownership of content you create and post on the Service. By posting content, you grant Cherry Blossom Development LLC a worldwide, royalty-free, non-exclusive license to host, store, transmit, display, and distribute that content solely for the purpose of operating and improving the Service.\n\nYou are solely responsible for all content you post. We do not endorse any user-submitted content and expressly disclaim all liability arising from it."
             )
 
             EulaSection(
-                number = "6",
+                number = "7",
                 title = "Reporting Violations",
                 body = "If you encounter content or behavior that violates this Agreement, please report it immediately using the in-app reporting tools or by contacting us at:\n\nabuse@cherryblossomdevelopment.com\n\nWhen content is reported or detected by our automated systems, it is immediately hidden from all users pending review. Users never see reported content while awaiting moderation. Our team reviews flagged content to confirm removal and take action against repeat offenders, including permanent account termination.\n\nReports submitted in good faith will be treated confidentially. We do not tolerate retaliation against users who report violations."
             )
 
             EulaSection(
-                number = "7",
+                number = "8",
                 title = "Automated Content Moderation",
                 body = "To help maintain a safe environment, the Service uses automated tools to review user-submitted content for violations of this Agreement. These tools include:\n\n• Keyword filtering — content is scanned against a list of prohibited terms maintained by Cherry Blossom Development LLC.\n\n• OpenAI Moderation API — content is submitted to OpenAI's moderation service, which analyzes text for hate speech, harassment, sexual content, violence, and related categories. This processing is performed by OpenAI, L.L.C., a third-party service provider, and is subject to OpenAI's Privacy Policy.\n\nContent flagged by either system may be automatically hidden and queued for human review. Automated moderation is not perfect — false positives can occur. If you believe your content was incorrectly removed, you may contact us at abuse@cherryblossomdevelopment.com to request a review.\n\nBy using the Service, you consent to your user-submitted content being processed by these automated systems as described above."
             )
 
             EulaSection(
-                number = "8",
+                number = "9",
                 title = "Enforcement and Account Termination",
                 body = "Cherry Blossom Development LLC reserves the right to suspend or permanently terminate any account, at any time and without prior notice, for any violation of this Agreement or for any conduct we determine to be harmful.\n\nUpon termination: your license to use the Service is immediately revoked, access to your account and all associated content will be disabled, active subscription fees are non-refundable in cases of policy violation, and we may retain records of your account and activity as required by law or for abuse prevention."
             )
 
             EulaSection(
-                number = "9",
+                number = "10",
                 title = "Disclaimer of Warranties",
                 body = "The Service is provided \"as is\" and \"as available,\" without warranties of any kind, express or implied. We do not warrant that the Service will be uninterrupted, error-free, or free of harmful components."
             )
 
             EulaSection(
-                number = "10",
+                number = "11",
                 title = "Limitation of Liability",
                 body = "To the maximum extent permitted by applicable law, Cherry Blossom Development LLC and its officers, directors, employees, and agents shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising out of or related to your use of the Service."
             )
 
             EulaSection(
-                number = "11",
+                number = "12",
                 title = "Governing Law",
                 body = "This Agreement is governed by the laws of the State of Washington, United States. Any disputes shall be resolved exclusively in the state or federal courts located in Spokane County, Washington."
             )
 
             EulaSection(
-                number = "12",
+                number = "13",
                 title = "Changes to This Agreement",
                 body = "We may update this EULA at any time. Your continued use of the Service after any changes constitutes your acceptance of the updated Agreement."
             )
 
             EulaSection(
-                number = "13",
+                number = "14",
                 title = "Contact Us",
                 body = "If you have questions or concerns about this Agreement, please contact us:\n\nCherry Blossom Development LLC\nSpokane, Washington, United States\nlegal@cherryblossomdevelopment.com"
             )

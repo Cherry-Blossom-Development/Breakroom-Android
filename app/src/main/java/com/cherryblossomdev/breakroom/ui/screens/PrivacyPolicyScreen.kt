@@ -65,7 +65,7 @@ fun PrivacyPolicyScreen(onNavigateBack: () -> Unit) {
         )
 
         Text(
-            text = "Effective Date: February 20, 2026",
+            text = "Effective Date: December 16, 2026",
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             textAlign = TextAlign.Center,
@@ -102,7 +102,7 @@ fun PrivacyPolicyScreen(onNavigateBack: () -> Unit) {
         PrivacySection(
             number = "4",
             title = "How We Share Your Information",
-            body = "We may share your information only in the following limited circumstances:\n\n• With Other Users: Content you post publicly is visible to others as you intend. Your username and profile are visible to other registered users within the App.\n• Service Providers: We work with trusted third-party vendors who assist us in operating the App. These providers are contractually obligated to protect your information.\n• Legal Requirements: We may disclose your information if required to do so by law or court order.\n• Business Transfers: In the event of a merger or acquisition, your information may be transferred as part of that transaction."
+            body = "We may share your information only in the following limited circumstances:\n\n• With Other Users: Content you post publicly is visible to others as you intend. Your username and profile are visible to other registered users within the App.\n• With Greywire Studio: Your account is shared with the Greywire Studio community (community.greywirestudio.com), another service run by Cherry Blossom Development LLC. Your profile, friends, direct messages, and Lyric Lab songs and lyrics are the same on both sites. Chat rooms, recordings, and bands stay on the site where they were created.\n• Service Providers: We work with trusted third-party vendors who assist us in operating the App. These providers are contractually obligated to protect your information.\n• Legal Requirements: We may disclose your information if required to do so by law or court order.\n• Business Transfers: In the event of a merger or acquisition, your information may be transferred as part of that transaction."
         )
 
         PrivacySection(
